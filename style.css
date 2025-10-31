@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    
+}
+body{
+    background-color: #f9fbfa;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  background-color: #4d4f50;
+    background-color: ;
+    padding: 10px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logotitre {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.tebcare {
+    color:rgb(68, 207, 158);
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav li a {
+    color: white;
+    font-weight: 500;
+}
+
+.nav .contact {
+    background-color: rgb(16, 110, 78);
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+
+.nav .contact:hover {
+    background-color: white;
+    color: #333;
+}
+
+.search-bar {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.search-bar input {
+    padding: 12px;
+    width: 350px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+}
+
+.search-bar button {
+    padding: 12px 25px;
+    background-color: rgb(16, 110, 78);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: rgb(48, 186, 140);
+    color: #333;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+.text {
+    max-width: 500px;
+}
+
+.text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.text p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.end {
+    color: rgb(68, 207, 158);
+    font-weight: 600;
+}
+
+.image img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.carousel {
+    width: 100vw;
+    height: 70vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    animation: slide 15s infinite linear;
+}
+
+.slides img {
+    width: 100vw;
+    height: 70vh;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0%, 25%   { transform: translateX(0); }
+    30%, 55%  { transform: translateX(-100vw); }
+    60%, 85%  { transform: translateX(-200vw); }
+    90%, 100% { transform: translateX(0); }
+}
+.ns{
+text-align: center;
+margin-top: 30px;
+}
+.pre-image{
+
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px;
+}
+.specialite-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 600px;
+}
+
+    
+
+.pre-medecin{
+display: flex;
+justify-content:center;
+align-items: center;
+background-color:rgb(68, 207, 158) ;
+gap: 50px;
+margin-top:30px ;
+margin: 40px 200px;
+border-radius: 20px;
+box-shadow: 0 5px 15px rgba(251, 252, 251, 0.2);
+color: white;
+}
+
+.button{
+    background-color:rgb(16, 110, 78) ;
+    border-radius:25px ;
+    cursor: pointer;
+    color: white;
+    padding: 8px 20px;
+    transition: 0.3s ease ;
+}
+.button:hover{
+    background-color:white ;
+    color: #333 ;
+}
+
+.img-rendez{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.img-rendez img{
+      width: 100%;
+      height: 600px;   
+}
+.rendez-vous {
+  max-width: 800px;
+  margin: 60px auto;
+
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  background-color: rgb(68, 207, 158);
+}
+
+.rendez-vous h2 {
+  text-align: center;
+  color: rgb(16, 16, 16);
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+   
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+label {
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border: 1px solid rgb(58, 166, 58);
+  outline: none;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.form-button {
+  text-align: center;
+}
+
+button {
+  padding: 10px 25px;
+  background-color: rgb(16, 110, 78);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: white;
+  color: #333;
+}
+
+footer {
+  width: 100%;
+  background-color: #2e3233;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  gap: 40px;
+  margin-top: 100px;
+}
+
+.content-footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 90%;
+  gap: 80px;
+}
+
+.logo-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 15px;
+}
+
+.logo-footer {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.color {
+  color: white;
+}
+
+.tous {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+}
+
+.mail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.map {
+  width: 250px;
+  height: 150px;
+  border-radius: 10px;
+  margin-top: 15px;
+  object-fit: cover;
+}
+
+.lin {
+  width: 50px;
+  border: 1px solid #4caf50;
+  margin-top: 5px;
+}
+
+footer p {
+  color: #dcdcdc;
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+}
+
+
+
+

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TebCare</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logotitre">
+            <img class="logo" src="images (1).jpeg" >
+            <h4><span class="tebcare">T</span>eb <span class="tebcare">C</span>are</h4>
+        </div>
+        <ul class="nav">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="specialite.html">Médecins</a></li>
+            <li><a class="contact.html" href="contact.html">Rendez-vous</a></li>
+        </ul>
+    </header>
+
+    <div class="search-bar">
+        <input type="text" placeholder="🔍 Rechercher un médecin ou un article...">
+        <button>Rechercher</button>
+    </div>
+
+    <section class="hero">
+        <div class="text">
+            <h1>Bienvenue sur <span class="tebcare">T</span>eb <span class="tebcare">C</span>are </h1>
+            <p>
+                Votre site de confiance pour tout ce qui concerne votre santé.<br>
+                Trouvez les meilleurs médecins, prenez vos rendez-vous<br>
+                facilement et suivez votre santé en ligne.
+            </p>
+            <h3 class="end">
+                Commencez dès maintenant et profitez<br>
+                d’une expérience santé simple et pratique !
+            </h3>
+        </div>
+        <div class="image">
+            <img src="6c599523460f54ddeba81f3cd689ae04.jpg">
+        </div>
+    </section>
+
+    <section class="carousel">
+        <div class="slides">
+            <img src="Capture d’écran 2025-10-28 162347.png" >
+            <img src="Capture d’écran 2025-10-28 164557.png" >
+            <img src="Capture d’écran 2025-10-28 164633.png" >
+        </div>
+    </section>
+   
+<footer>
+        <div class="content-footer">
+        <div class="logo-content"><img class="logo-footer" src="images (1).jpeg">
+    
+        <div class="tous">
+            <h3 class="color">Contact <hr class="lin"></h3>
+            <div class="mail">
+            <div class="Contact"><img src="Téléphone_icône.png" width="30px" height="30px"><p class="color">06 23 45 67 89</p></div>
+            <div class="Contact"><img src="gmail.png"  width="30px" height="30px"><p class="color">TebCare@gmail.com</p></div>
+           
+            </div>
+ <img class="map" src="4f493501c7bd139eff667feba3546e82.jpg" >
+        </div>
+
+        
+        <p class="color"> 
+            TebCare – Parce que votre bien-être est notre priorité.    
+                </p>
+    </footer>
+
+
+    <script>
+        const slides = document.querySelector('.slides');
+        slides.addEventListener('mouseenter', () => {
+            slides.style.animationPlayState = 'paused';
+        });
+        slides.addEventListener('mouseleave', () => {
+            slides.style.animationPlayState = 'running';
+        });
+    </script>
+</body>
+</html>
