@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="style.css">
     <title>Médecins</title>
 </head>
-<body>
+<body class="bagr">
     <header>
         <div class="logotitre">
             <img class="logo" src="images (1).jpeg" >
@@ -17,11 +17,10 @@
             <li><a href="specialite.html">Médecins</a></li>
             <li><a href="contact.html">Rendez-vous</a></li>
         </ul>
+         <button onclick="toggleDarkMode()">🌙</button>
     </header>
-    <div>
-        <img class="specialite-image" src="8927178c4f6f07286e9395304857fe14.jpg" >
-    </div>
-     <section>
+  
+     <section >
         
         <h1 class="ns">Notre Médecins</h1>
 <div class="pre-medecin">
@@ -97,6 +96,12 @@
             TebCare – Parce que votre bien-être est notre priorité.    
                 </p></div>
     </footer>
+     <script>
+       function toggleDarkMode() {
+      document.body.classList.toggle("dark");
+          }
+    </script>
+
 
 </body>
 </html>

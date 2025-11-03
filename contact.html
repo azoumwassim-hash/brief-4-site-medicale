@@ -6,7 +6,7 @@
     <title>Rendez-vous</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="bgr">
     <header>
         <div class="logotitre">
             <img class="logo" src="images (1).jpeg" >
@@ -18,13 +18,11 @@
 
             <li><a class="contact.html" href="contact.html">Rendez-vous</a></li>
         </ul>
+         <button onclick="toggleDarkMode()">🌙</button>
     </header>
-    <div class="img-rendez">
-        <img src="08ef0cbe2826e7a82ecce8137f9331ed.jpg">
-
-    </div>
+   
      <section class="rendez-vous">
-  <h2>Prendre un rendez-vous 🩺</h2>
+  <h2>Prendre un rendez-vous </h2>
   <form>
     <div class="form-row">
       <div class="form-group">
@@ -100,6 +98,11 @@
             TebCare – Parce que votre bien-être est notre priorité.    
                 </p></div>
     </footer>
+    <script>
+       function toggleDarkMode() {
+      document.body.classList.toggle("dark");
+          }
+    </script>
 
 </body>
 </html>
